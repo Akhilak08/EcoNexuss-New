@@ -1,4 +1,4 @@
-
+cd 
 
 import 'dotenv/config';
 
