@@ -1,0 +1,32 @@
+# Private staging only. The workspace has no authenticated operator identity.
+services:
+  - type: pserv
+    name: econexus-workspace
+    runtime: node
+    plan: starter
+    autoDeployTrigger: "off"
+    buildCommand: npm ci --prefix backend && npm ci --prefix frontend && npm run build --prefix frontend
+    startCommand: npm start --prefix backend
+    envVars:
+      - key: NODE_VERSION
+        value: "24.18.0"
+      - key: HOST
+        value: "0.0.0.0"
+      - key: PORT
+        value: "10000"
+      - key: SERVE_WEB
+        value: "true"
+      - key: DATA_MODE
+        value: mongo
+      - key: IMAGE_STORAGE
+        value: cloudinary
+      - key: MONGODB_URI
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: DEMO_PROFILE_ID
+        sync: false

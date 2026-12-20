@@ -1,0 +1,44 @@
+.textile-page { min-width:0; }
+.textile-intro { display:flex; align-items:center; justify-content:space-between; gap:16px; color:var(--dark); }
+.textile-intro p { color:var(--muted); margin-top:5px; }
+.textile-intro > svg { color:var(--primary); flex:none; }
+.impact-strip { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.impact-strip span { display:grid; gap:3px; padding:14px 16px; background:var(--mint); border:1px solid var(--line); border-radius:14px; color:var(--muted); font-size:14px; }
+.impact-strip strong { color:var(--dark); }
+.sample-controls { display:flex; flex-wrap:wrap; gap:8px; }
+.sample-label { background:#FEF3C7; color:#854D0E; padding:10px 14px; border-radius:12px; font-size:14px; }
+.textile-panel { display:grid; gap:16px; }
+.textile-panel > h2 { margin:0; }
+.impact-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.impact-card { display:grid; gap:4px; padding:15px; border:1px solid var(--line); border-radius:12px; min-width:0; }
+.impact-card strong { color:var(--dark); font-size:26px; font-variant-numeric:tabular-nums; }
+.impact-card span { color:var(--muted); font-size:14px; }
+.textile-chart-area { height:210px; min-width:0; }
+.donation-list { display:grid; gap:14px; }
+.donation-card { padding:18px; border:1px solid var(--line); border-radius:14px; min-width:0; }
+.donation-heading { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap; }
+.donation-heading h3 { color:var(--dark); }
+.textile-status { border-radius:99px; background:#DDEFE2; color:var(--dark); padding:5px 10px; font-size:12px; font-weight:700; }
+.tracking-id { color:var(--muted); font-size:12px; overflow-wrap:anywhere; margin-top:6px; }
+.textile-photo { display:block; max-width:100%; max-height:220px; border-radius:10px; margin-top:12px; object-fit:cover; }
+.timeline { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:16px 0 0; }
+.timeline li { display:flex; align-items:center; gap:6px; padding:5px 8px; background:#F1F5F2; border-radius:8px; color:var(--muted); font-size:12px; }
+.timeline li span { display:grid; place-items:center; width:20px; height:20px; border-radius:50%; background:#DDE5DF; font-weight:700; }
+.timeline li.reached { background:var(--mint); color:var(--dark); }
+.timeline li.current { background:var(--primary); color:white; }
+.timeline li.current span { background:#FFFFFF40; }
+.workflow,.workflow form,.inline-form { display:grid; gap:12px; }
+.workflow { margin-top:12px; }
+.workflow .button,.inline-form .button { justify-self:start; }
+.workflow fieldset { border:1px solid var(--line); border-radius:12px; display:grid; gap:8px; }
+.check-label { display:flex; align-items:center; gap:8px; font-weight:500; }
+.check-label input { width:auto; }
+.registry-row { border-top:1px solid var(--line); padding-top:12px; overflow-wrap:anywhere; }
+.textile-notice { background:var(--mint); color:var(--dark); padding:12px 16px; border-radius:12px; }
+@media(max-width:650px) {
+  .impact-strip { grid-template-columns:1fr; gap:6px; }
+  .impact-strip span { padding:9px 12px; }
+  .impact-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .impact-card,.donation-card { padding:12px; }
+  .textile-chart-area { height:190px; }
+}
